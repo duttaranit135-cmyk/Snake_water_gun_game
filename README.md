@@ -12,7 +12,7 @@ A simple Snake Water Gun game built with **Python**. The player competes against
 
 ## 🛠️ Built With
 
-- Python 3
+- Python 
 
 ## 📜 Game Rules
 
